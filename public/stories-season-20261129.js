@@ -16,9 +16,10 @@
         node.textContent = january ? '新年会の集客に。' : '忘年会・新年会の集客に。';
       });
       notice.querySelectorAll('[data-st-seasonal-copy]').forEach(node => {
+        const compact = node.dataset.stSeasonalCopy === 'compact';
         node.textContent = january
-          ? '新年会のご予約・直前の空き席のお知らせに。'
-          : '宴会コース・貸切・空き席を、ぶるがご紹介。';
+          ? (compact ? '新年会の予約・空き席の告知に。' : '新年会のご予約・直前の空き席のお知らせに。')
+          : (compact ? '宴会・貸切・空席の予約を後押し。' : '宴会コース・貸切・空き席を、ぶるがご紹介。');
       });
     });
     const next = [start, newYear, end].find(boundary => boundary > now);
