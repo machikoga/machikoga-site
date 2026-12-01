@@ -409,3 +409,14 @@
  .st-faq-items p{font-size:16px}
 }
 @media(max-width:360px){.st-reach-focus>strong{font-size:34px;gap:5px}.st-hero-benefit{font-size:19px}.st-hero-description{font-size:16px}}
+
+/* Campaign prices: four clear options, including banner placement alone. */
+.st-campaign-label{display:inline-flex;margin-top:17px;border-radius:100px;padding:5px 14px;background:#c93e18;color:#fff;font-size:13px;line-height:1.6;font-weight:900}
+.st-campaign-label+.st-entry-price{margin-top:10px}
+.st-campaign-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.st-campaign-grid .st-plan-purpose{font-size:14px}
+.st-campaign-grid .st-plan-size{font-size:14px}
+.st-campaign-grid .st-price-card li{font-size:16px}
+.st-campaign-grid .st-price-card .st-button{font-size:16px}
+@media(max-width:850px){.st-campaign-grid{grid-template-columns:minmax(0,1fr)}.st-campaign-grid .st-plan-purpose{font-size:13px}.st-campaign-grid .st-price-card .st-button{font-size:14px}.st-campaign-grid .st-price-card li{font-size:14px}}
+@media(max-width:680px){.st-campaign-label{font-size:12px;padding:5px 12px}.st-campaign-grid .st-plan-purpose{font-size:12px}.st-campaign-grid .st-plan-size{font-size:13px}.st-campaign-grid .st-price-card .st-button{font-size:15px}.st-campaign-grid .st-price-card li{font-size:15px}}
