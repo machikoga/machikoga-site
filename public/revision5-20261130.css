@@ -1,0 +1,145 @@
+/* Review 5: preserve every screenshot's natural proportions. */
+.visual-revision :is(h1,h2,h3,h4,h5,h6){
+  font-family:"Hiragino Sans","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;
+  font-weight:900!important;
+  font-synthesis:weight;
+  letter-spacing:0;
+  line-height:1.5;
+  text-wrap:balance;
+}
+.visual-revision :is(h1,h2,h3,h4,h5,h6) :is(span,em,strong,b){font-weight:inherit!important}
+.visual-revision .v-hero h1{font-size:clamp(32px,3.4vw,46px);line-height:1.5;letter-spacing:-.02em}
+.visual-revision .v-heading h2,
+.visual-revision .editorial-split h2,
+.visual-revision .home-ad h2,
+.visual-revision .v-contact h2{font-size:clamp(28px,2.7vw,36px);line-height:1.55;letter-spacing:-.01em}
+.visual-revision h3{font-size:23px;line-height:1.55}
+.visual-revision .v-hero .v-lead,
+.visual-revision .v-heading>p:last-child:not(.v-kicker){font-size:17px;line-height:1.9}
+.visual-revision .v-kicker{font-size:15px;line-height:1.8}
+.visual-revision .v-reassure{font-size:13px}
+.visual-revision .picture-banner h3{font-size:25px}
+.visual-revision .service-banners>.picture-banner:first-child h3{font-size:34px}
+.visual-revision .sponsor-strip .picture-banner h3{font-size:34px}
+.visual-revision .photo-line-tile h3{font-size:18px}
+.visual-revision .member-ticket h3{font-size:22px}
+.visual-revision .billing-rows h3{font-size:19px}
+.visual-revision .support-options h3,
+.visual-revision .initial-three h3{font-size:20px}
+
+.three-shops.natural-phones{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  align-items:start;height:auto!important;min-height:0;width:100%;max-width:540px;
+  padding:24px 0 0;margin-inline:auto;
+}
+.three-shops.natural-phones .sample-phone{
+  position:relative;inset:auto;transform:none;width:100%;height:auto;
+  border:1px solid #eed2ba;border-radius:21px;padding:9px 5px 0;
+  background:#fff;box-shadow:0 12px 25px #8c462517;
+}
+.three-shops.natural-phones .sample-phone>img{
+  display:block;width:100%;height:auto;aspect-ratio:393/720;
+  object-fit:contain;object-position:center;border-radius:13px 13px 0 0;
+}
+.three-shops.natural-phones .screen-notch{display:none}
+.three-shops.natural-phones .screen-caption{
+  position:static;display:block;font-size:12px;line-height:1.5;padding:11px 1px;
+  background:#fff;color:#563725;white-space:nowrap;font-weight:800;
+}
+.three-shops.natural-phones .scene-orbit{width:100%;height:auto;aspect-ratio:1;top:0;left:0;background:#ffdab8}
+.three-shops.natural-phones .scene-talk{
+  grid-column:1/-1;position:static;inset:auto;width:100%;max-width:none;
+  justify-content:center;gap:7px;margin-top:13px;
+}
+.three-shops.natural-phones .scene-talk>img{width:75px}
+.three-shops.natural-phones .scene-talk>p{font-size:15px;line-height:1.75;padding:13px 17px}
+.shop-samples>a>div{height:auto;max-width:275px;margin-inline:auto}
+.shop-samples img{height:auto;aspect-ratio:393/720;object-fit:contain}
+
+/* The website screenshot is a page card; the story keeps its native 9:16 ratio. */
+.visual-scene.ad-scene{
+  display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:18px;
+  width:100%;max-width:480px;height:auto;min-height:0;padding-top:20px;margin-inline:auto;
+}
+.ad-scene .real-screen{
+  position:relative;inset:auto;transform:none;width:100%;height:auto;
+  border:5px solid #fff;border-radius:19px;
+}
+.ad-scene .ad-site{margin-top:24px}
+.ad-scene .real-screen>img{height:auto;width:100%;object-fit:contain;object-position:center}
+.ad-scene .ad-site>img{aspect-ratio:393/550}
+.ad-scene .ad-story>img{aspect-ratio:9/16}
+.ad-scene .screen-notch{display:none}
+.ad-scene .screen-caption{position:static;display:block;font-size:12px;padding:9px 3px;line-height:1.5;background:#fff}
+.ad-scene>.scene-buru{grid-column:1/-1;position:static;width:95px;justify-self:center;margin-top:-10px}
+.ad-scene>.scene-orbit{width:100%;height:auto;aspect-ratio:1;top:0;left:0}
+
+/* One prominent audience statement per page. */
+.hero-reach{border-left-width:5px;padding:20px 23px;margin:23px 0 25px;max-width:none}
+.hero-reach>p{font-size:14px!important;font-weight:800;line-height:1.65;margin:0 0 6px!important}
+.hero-reach>strong{font-size:clamp(42px,4.4vw,60px);gap:8px;line-height:1.3;letter-spacing:-.045em}
+.hero-reach>strong i{font-size:.48em}
+.hero-reach>strong small{font-size:16px}
+.hero-reach>span{font-size:14px;line-height:1.8;margin-top:10px}
+.hero-reach>small{font-size:11px;line-height:1.7;margin-top:9px}
+.home-ad .hero-reach{margin-top:0}
+.ad-hero .v-hero-grid{padding-block:42px}
+
+@media(min-width:681px) and (max-width:1020px){
+  .visual-revision .v-hero h1{font-size:33px}
+  .three-shops.natural-phones{gap:7px}
+  .three-shops.natural-phones .sample-phone{padding:6px 3px 0;border-radius:15px}
+  .three-shops.natural-phones .sample-phone>img{border-radius:9px 9px 0 0}
+  .three-shops.natural-phones .screen-caption{font-size:9px;padding-block:8px}
+  .three-shops.natural-phones .scene-talk>p{font-size:13px;padding:11px 13px}
+  .hero-reach{padding:18px}
+  .hero-reach>strong{font-size:38px;gap:5px}
+  .hero-reach>strong small{font-size:13px}
+  .hero-reach>p,.hero-reach>span{font-size:12px!important}
+}
+@media(max-width:680px){
+  .visual-revision .v-hero h1,
+  .visual-revision .home-hero-v h1{font-size:clamp(24px,7.1vw,30px);line-height:1.5;margin-block:12px 19px}
+  .visual-revision .v-heading h2,
+  .visual-revision .editorial-split h2,
+  .visual-revision .home-ad h2,
+  .visual-revision .v-contact h2{font-size:26px;line-height:1.6}
+  .visual-revision h3{font-size:22px}
+  .visual-revision .v-hero .v-lead,
+  .visual-revision .v-heading>p:last-child:not(.v-kicker){font-size:16px;line-height:1.9}
+  .visual-revision .v-kicker{font-size:13px}
+  .visual-revision .v-reassure{font-size:12px}
+  .visual-revision .picture-banner h3{font-size:23px}
+  .visual-revision .service-banners>.picture-banner:first-child h3,
+  .visual-revision .sponsor-strip .picture-banner h3{font-size:27px}
+  .visual-revision .photo-line-tile h3{font-size:clamp(11px,3.35vw,15px)}
+  .visual-revision .member-ticket h3{font-size:17px}
+  .visual-revision .initial-three h3{font-size:17px}
+  .visual-revision .billing-rows h3{font-size:18px}
+  .three-shops.natural-phones{gap:8px;padding-top:12px;max-width:390px;margin-block:8px 25px}
+  .three-shops.natural-phones .sample-phone{border-radius:16px;padding:7px 3px 0}
+  .three-shops.natural-phones .sample-phone>img{border-radius:9px 9px 0 0}
+  .three-shops.natural-phones .screen-caption{font-size:10px;padding:9px 0}
+  .three-shops.natural-phones .scene-talk{gap:4px;margin-top:12px}
+  .three-shops.natural-phones .scene-talk>img{width:59px}
+  .three-shops.natural-phones .scene-talk>p{font-size:12px;line-height:1.7;padding:10px 12px}
+  .shop-samples>a>div{height:auto;max-width:255px}
+  .visual-scene.ad-scene{gap:14px;padding-top:12px;max-width:360px}
+  .ad-scene .screen-caption{font-size:10px;padding:8px 1px}
+  .ad-scene>.scene-buru{width:75px;margin-top:-5px}
+  .hero-reach{padding:18px 17px;margin-block:8px 22px;order:2}
+  .hero-reach>p{font-size:12px!important}
+  .hero-reach>strong{font-size:clamp(34px,11vw,46px);gap:5px}
+  .hero-reach>strong small{font-size:14px}
+  .hero-reach>span{font-size:13px}
+  .hero-reach>small{font-size:10px}
+  .ad-hero .v-hero-grid{padding-top:25px}
+}
+@media(max-width:360px){
+  .visual-revision .v-hero h1,.visual-revision .home-hero-v h1{font-size:24px}
+  .visual-revision .v-heading h2,.visual-revision .home-ad h2{font-size:24px}
+  .three-shops.natural-phones{gap:6px}
+  .three-shops.natural-phones .screen-caption{font-size:8.5px}
+  .hero-reach>strong{font-size:31px;gap:4px}
+  .hero-reach>strong small{font-size:12px}
+}

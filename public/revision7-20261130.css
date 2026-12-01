@@ -1,0 +1,60 @@
+/* The frame and the captured viewport share one ratio: no letterboxing or stretch. */
+.instagram-mobile-screen{display:block;position:absolute;inset:0;overflow:hidden;border-radius:20px}
+.instagram-mobile-screen>img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center}
+.visual-revision .picture-banner.banner-instagram{
+  --instagram-card-height:340px;
+  height:var(--instagram-card-height);min-height:var(--instagram-card-height);
+  grid-template-columns:minmax(0,1fr) calc((var(--instagram-card-height) - 2px)*375/786);
+}
+.visual-revision .banner-instagram .banner-art{
+  position:relative;align-self:stretch;width:100%;height:100%;padding:0;border:0;
+  border-radius:20px;overflow:visible;background:transparent;
+}
+.banner-instagram .banner-small-buru{left:-70px;right:auto;bottom:0;width:70px}
+
+.ig-window{
+  --instagram-window-height:505px;
+  height:var(--instagram-window-height);width:calc(var(--instagram-window-height)*375/786);
+  top:0;left:50%;right:auto;transform:translateX(-50%);
+  border:0;padding:0;border-radius:23px;background:transparent;
+}
+.ig-window>.window-bar{display:none}
+.ig-window>a{height:100%;width:100%;margin:0;padding:0;background:transparent}
+.ig-window>a>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.profile-proof.full-account{
+  width:min(100%,267px);justify-self:center;border:0;padding:0;
+  border-radius:20px;overflow:hidden;background:transparent;box-shadow:0 14px 30px #8c462519;
+}
+.profile-proof.full-account img{width:100%;height:auto;max-height:none;aspect-ratio:375/786;object-fit:cover}
+.profile-proof.full-account>span{background:#fff4e7}
+.line-profile{
+  width:auto;height:100%;max-width:none;aspect-ratio:375/786;
+  object-fit:cover;object-position:center;border:0;border-radius:12px;
+  transform:none;background:transparent;
+}
+.line-art-export .line-profile{width:auto;height:100%;border:0;border-radius:28px}
+
+.banner-art-export .picture-banner.banner-instagram{
+  height:500px;min-height:500px;
+  grid-template-columns:minmax(0,1fr) calc(500px*375/786);
+}
+.banner-art-export .banner-instagram .banner-art{
+  border:0;padding:0;border-radius:22px;overflow:visible;background:transparent;
+}
+.banner-art-export .banner-instagram .banner-small-buru{width:245px;left:-270px;right:auto}
+.banner-art-export .banner-instagram .instagram-mobile-screen{border-radius:22px}
+
+@media(max-width:1020px){
+  .ig-window{--instagram-window-height:460px}
+}
+@media(max-width:680px){
+  .visual-revision .picture-banner.banner-instagram{--instagram-card-height:clamp(300px,78vw,440px)}
+  .banner-instagram .banner-small-buru{left:-50px;right:auto;width:50px}
+  .ig-window{transform:translateX(-50%)}
+  .profile-proof.full-account{width:min(100%,240px)}
+  .line-profile{border:0;border-radius:8px}
+}
+@media(max-width:360px){
+  .visual-revision .picture-banner.banner-instagram{--instagram-card-height:280px}
+  .banner-instagram .banner-small-buru{left:-40px;width:40px}
+}

@@ -1,0 +1,51 @@
+.visual-revision .nav-home-scene-v10{display:grid;grid-template-columns:1fr;gap:16px;height:auto!important;min-height:0;max-width:490px;margin-inline:auto;padding-top:8px;isolation:isolate}
+.nav-home-scene-v10>.scene-orbit{width:100%;height:auto;aspect-ratio:1;left:0;top:7%;background:#ffd3ad;z-index:-1}
+.visual-revision .nav-home-scene-v10>.homepage-preview-v10{position:relative;inset:auto;transform:none;display:block;width:250px;height:auto;margin:0 auto;border:1px solid #edb992;border-radius:25px;padding:7px 6px 0;background:#fff;box-shadow:0 16px 35px #a24d241c;overflow:hidden}
+.nav-home-scene-v10 .homepage-preview-v10>img{display:block;width:100%;height:auto;aspect-ratio:378/720;object-fit:contain;border-radius:18px 18px 0 0}
+.nav-home-scene-v10 .screen-caption{position:static;display:block;font-size:12px;font-weight:800;padding:12px 2px;background:#fff;color:#6f422a;line-height:1.5;white-space:nowrap}
+.visual-revision .nav-home-scene-v10>.scene-talk{position:static;inset:auto;width:100%;max-width:none;margin:0;justify-content:center;gap:7px}
+.nav-home-scene-v10 .scene-talk>img{width:75px}
+.nav-home-scene-v10 .scene-talk>p{font-size:15px;line-height:1.75;padding:13px 17px}
+.visual-revision .member-benefit-v10{display:grid;grid-template-columns:84px minmax(0,1fr) 22px;gap:20px;padding:25px 30px;border:1.5px solid #ed783b;background:#fff0e2;border-radius:23px;align-items:center;text-decoration:none;box-shadow:0 5px 0 #e8581910}
+.visual-revision .member-benefit-v10>img{width:84px;max-width:100%;margin:0;align-self:center}
+.visual-revision .member-benefit-v10 h3{font-size:28px;line-height:1.55;letter-spacing:0;margin:9px 0 13px;color:#843719;text-wrap:initial}
+.member-benefit-v10 .member-benefit-copy-v10{min-width:0}
+.member-benefit-v10 .copy-unit{display:inline-block;white-space:nowrap}
+.member-benefit-v10 .member-benefit-copy-v10 .copy-unit{font-size:inherit;line-height:inherit;color:inherit}
+.visual-revision .member-benefit-v10 .member-benefit-kicker-v10{font-size:12px;line-height:1.8;color:#945337;margin:0}
+.visual-revision .member-benefit-v10 .member-benefit-method-v10{display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px;font-size:15px;line-height:1.7;margin:0 0 10px;color:#744830}
+.visual-revision .member-benefit-v10 .member-benefit-free-v10{display:inline-flex;align-items:baseline;gap:7px;padding:3px 12px;border-radius:99px;background:#d74420;color:#fff;font-size:13px;font-weight:800;line-height:1.6}
+.visual-revision .member-benefit-v10 .member-benefit-free-v10 strong{font-size:20px;color:inherit;margin:0;line-height:1.5}
+.visual-revision .member-benefit-v10 .member-benefit-note-v10{display:block;font-size:12px;line-height:1.9;color:#835f49}
+.visual-revision .member-benefit-v10 .member-benefit-note-v10 .copy-unit{display:inline-block;font-size:inherit;line-height:inherit}
+.visual-revision .member-benefit-v10>.icon{display:block;width:22px;height:22px;color:#d74420}
+@media(max-width:1020px){
+ .visual-revision .nav-home-scene-v10>.homepage-preview-v10{width:230px}
+ .visual-revision .member-benefit-v10{grid-template-columns:65px minmax(0,1fr);padding:23px;gap:15px}
+ .visual-revision .member-benefit-v10>img{width:65px}
+ .visual-revision .member-benefit-v10>.icon{display:none}
+ .visual-revision .member-benefit-v10 h3{font-size:24px}
+ .nav-home-scene-v10 .scene-talk>p{font-size:13px;padding:11px 13px}
+}
+@media(max-width:680px){
+ .visual-revision .nav-home-scene-v10{width:100%;max-width:354px;gap:13px;padding-top:4px;margin-block:8px 22px}
+ .visual-revision .nav-home-scene-v10>.homepage-preview-v10{width:238px;border-radius:24px;padding:6px 5px 0}
+ .nav-home-scene-v10 .screen-caption{font-size:11px;padding:10px 1px}
+ .nav-home-scene-v10 .scene-talk>img{width:59px}
+ .nav-home-scene-v10 .scene-talk>p{font-size:12px;line-height:1.7;padding:10px 12px}
+ .visual-revision .member-benefit-v10{grid-template-columns:54px minmax(0,1fr);padding:20px 17px;gap:11px;border-radius:19px;align-items:start}
+ .visual-revision .member-benefit-v10>img{width:54px;margin-top:35px}
+ .visual-revision .member-benefit-v10 h3{font-size:21px;margin-block:10px 13px}
+ .visual-revision .member-benefit-v10 .member-benefit-kicker-v10{font-size:10px;line-height:1.8}
+ .visual-revision .member-benefit-v10 .member-benefit-method-v10{font-size:12px;gap:7px;margin-bottom:10px}
+ .visual-revision .member-benefit-v10 .member-benefit-free-v10{font-size:11px;padding:3px 10px;gap:5px}
+ .visual-revision .member-benefit-v10 .member-benefit-free-v10 strong{font-size:18px}
+ .visual-revision .member-benefit-v10 .member-benefit-note-v10{font-size:10px}
+}
+@media(max-width:360px){
+ .visual-revision .nav-home-scene-v10>.homepage-preview-v10{width:224px}
+ .visual-revision .member-benefit-v10{grid-template-columns:43px minmax(0,1fr);padding:18px 13px;gap:10px}
+ .visual-revision .member-benefit-v10>img{width:43px}
+ .visual-revision .member-benefit-v10 h3{font-size:19px}
+ .visual-revision .member-benefit-v10 .member-benefit-kicker-v10{font-size:9px}
+}
