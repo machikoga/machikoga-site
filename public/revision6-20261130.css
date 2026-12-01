@@ -1,0 +1,82 @@
+/* Intentional phrase boundaries. Layout changes before shrinking the text. */
+html{scroll-behavior:auto}
+.copy-line{display:block;white-space:nowrap;text-wrap:nowrap}
+.copy-unit{display:inline-block;white-space:nowrap;text-wrap:nowrap}
+.visual-revision .v-hero h1 .copy-line{display:block}
+:is(.visual-revision,.banner-art-export,.line-art-export) :is(h1,h2,h3,h4,h5,h6){font-family:"Hiragino Sans","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif;font-weight:900!important}
+.visual-revision p{text-wrap:pretty;line-break:strict}
+.visual-revision .picture-banner{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+.visual-revision .picture-banner h3{font-size:25px;line-height:1.5;letter-spacing:0;text-wrap:initial}
+.visual-revision .picture-banner p{font-size:15px;line-height:1.85}
+.visual-revision .service-banners>.banner-ads{grid-column:1/-1;grid-template-columns:minmax(0,1.25fr) minmax(0,.8fr);min-height:320px}
+.visual-revision .service-banners>.banner-ads .banner-text{padding-left:36px}
+.visual-revision .service-banners>.banner-ads h3{font-size:34px;line-height:1.5}
+.visual-revision .service-banners>.banner-ads p{font-size:18px}
+.banner-lesson .banner-art{border-radius:20px 0 0 20px;background:#f6ead7}
+.banner-lesson .banner-art>img:first-child{object-fit:contain;object-position:center;transform:none}
+.banner-lesson .banner-small-buru{width:75px}
+.banner-ads .banner-art>img:first-child{width:auto;height:86%;aspect-ratio:9/16;max-width:90%;object-fit:contain;top:7%;left:10%}
+.lesson-scene .main-photo img{object-fit:contain;object-position:center;background:#fff2df}
+.line-course{object-fit:contain;object-position:center;background:#fff4e5;transform:none}
+.home-ad .v-tag{font-size:15px}
+.home-ad h2 .copy-line{line-height:1.55}
+.home-ad .hero-reach{margin-bottom:25px}
+.reach-benefit b{font-weight:800}
+.hero-reach>span .copy-unit{white-space:nowrap}
+.v-contact-inner{display:grid;grid-template-columns:130px minmax(0,1fr);gap:42px;max-width:1000px;margin-inline:auto}
+.v-contact-inner>div{min-width:0}
+.v-contact .contact-buru{width:130px;max-width:100%;margin:0;align-self:center}
+.visual-revision .v-contact h2{font-size:clamp(27px,3vw,35px);line-height:1.65;letter-spacing:0;text-wrap:initial}
+.v-contact p{font-size:16px;line-height:1.95}
+.v-contact .v-kicker{font-size:14px}
+.v-contact .line-button{max-width:100%;min-width:0;text-align:center;line-height:1.7}
+.v-contact .contact-dm a{display:inline-block;text-wrap:pretty}
+.banner-art-export .banner-ads h3{font-size:52px;line-height:1.4}
+.banner-art-export .banner-lesson h3{font-size:60px}
+.banner-art-export .banner-lesson p{font-size:27px}
+.banner-art-export .banner-support h3{font-size:50px}
+.banner-art-export .banner-lesson .banner-art{border-radius:25px 0 0 25px}
+.banner-art-export .banner-lesson .banner-small-buru{width:140px}
+@media(min-width:681px) and (max-width:1020px){
+  .visual-revision .v-hero h1{font-size:clamp(26px,3.6vw,32px)}
+  .visual-revision .footer-top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+  .visual-revision .footer-top .brand strong,.visual-revision .footer-top .brand small{white-space:nowrap}
+  .visual-revision .footer-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;width:100%}
+  .visual-revision .picture-banner{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+  .visual-revision .picture-banner h3{font-size:21px}
+  .visual-revision .picture-banner p{font-size:13px}
+  .visual-revision .service-banners>.banner-ads h3{font-size:30px}
+  .v-contact-inner{grid-template-columns:90px minmax(0,1fr);gap:24px}
+  .v-contact .contact-buru{width:90px}
+  .visual-revision .v-contact h2{font-size:29px}
+}
+@media(max-width:680px){
+  .visual-revision .footer-top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+  .visual-revision .footer-top .brand strong,.visual-revision .footer-top .brand small{white-space:nowrap}
+  .visual-revision .footer-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;width:100%}
+  .visual-revision .picture-banner{grid-template-columns:minmax(0,1fr) minmax(0,.7fr)}
+  .visual-revision .picture-banner h3{font-size:22px}
+  .visual-revision .picture-banner p{font-size:13px}
+  .visual-revision .sponsor-strip .picture-banner h3{font-size:22px}
+  .visual-revision .service-banners>.banner-ads{grid-column:auto;grid-template-columns:minmax(0,1fr) minmax(0,.65fr);min-height:270px}
+  .visual-revision .service-banners>.banner-ads .banner-text{padding-left:23px}
+  .visual-revision .service-banners>.banner-ads h3{font-size:22px}
+  .visual-revision .service-banners>.banner-ads p{font-size:13px}
+  .banner-lesson .banner-small-buru{width:52px}
+  .home-ad .v-tag{font-size:13px}
+  .v-contact-inner{grid-template-columns:minmax(0,1fr);gap:15px}
+  .v-contact .contact-buru{width:74px;max-width:none;margin:0}
+  .visual-revision .v-contact h2{font-size:clamp(21px,5.7vw,27px);line-height:1.7;margin-top:10px}
+  .v-contact p{font-size:15px;line-height:1.95}
+  .v-contact .v-kicker{font-size:12px}
+  .v-contact .contact-dm a{font-size:12px;line-height:1.8}
+  .v-contact .line-button{font-size:14px;padding-inline:17px}
+}
+@media(max-width:360px){
+  .visual-revision .service-banners>.picture-banner:first-child h3{font-size:22px}
+  .visual-revision .sponsor-strip .picture-banner h3{font-size:20px}
+  .visual-revision .service-banners>.banner-ads{grid-template-columns:minmax(0,1fr) minmax(0,.55fr)}
+  .visual-revision .picture-banner h3{font-size:20px}
+  .visual-revision .service-banners>.banner-ads h3{font-size:18px}
+  .visual-revision .service-banners>.banner-ads p{font-size:12px}
+}

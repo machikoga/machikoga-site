@@ -1,0 +1,74 @@
+.ig-support-offer-v18{margin:24px 0 30px}
+.ig-recommend-v18{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:30px;align-items:center;border:2px solid #e55b28;border-radius:22px;background:#fff1df;padding:32px;box-shadow:0 7px 0 #e65c1e12}
+.ig-offer-copy-v18{min-width:0}
+.ig-recommend-tag-v18{display:inline-block;font-size:14px;font-weight:900;line-height:1.7;color:#fff;background:#cf461e;border-radius:99px;padding:5px 16px;margin:0 0 15px}
+.visual-revision .ig-recommend-v18 h3{font-size:32px;font-weight:900;line-height:1.55;margin:0 0 16px;text-wrap:initial;letter-spacing:0}
+.ig-recommend-v18 h3 em{font-style:normal;color:#c74018}
+.ig-offer-lead-v18{font-size:16px;line-height:1.9;color:#705140;text-wrap:pretty}
+.ig-support-points-v18{display:flex;flex-wrap:wrap;gap:8px 16px;list-style:none;margin:18px 0;padding:0;font-size:14px;font-weight:700;line-height:1.7;color:#8d421f}
+.ig-support-points-v18 li:before{content:'✓';margin-right:5px;color:#d34b20}
+.ig-service-label-v18{display:flex;gap:5px 13px;flex-wrap:wrap;font-size:15px;font-weight:800;line-height:1.8;margin-top:18px;color:#7d452b}
+.ig-option-price-v18{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;color:#c43c18;font-weight:800;line-height:1.4;margin:4px 0 9px}
+.ig-option-price-v18 strong{font-size:44px;font-weight:900;letter-spacing:-.015em}
+.ig-option-price-v18>span{font-size:18px}
+.ig-total-v18{font-size:16px;line-height:1.9;display:flex;flex-wrap:wrap;gap:0 10px;color:#71503b}
+.ig-total-v18 b{font-size:20px;color:#a43d1c;font-weight:900}
+.ig-initial-v18{font-size:13px;line-height:1.9;color:#795b47;margin:9px 0 18px}
+.ig-recommend-v18 .v-button{font-size:16px;min-height:50px;padding:13px 23px;max-width:100%;white-space:normal}
+.ig-offer-art-v18{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin:0}
+.ig-offer-art-v18>img:first-child{display:block;width:88px;height:auto}
+.ig-offer-art-v18>span{font-size:24px;color:#c75a28;font-weight:900}
+.ig-offer-art-v18>img:nth-of-type(2){display:block;width:150px;height:auto;border:4px solid #fff;border-radius:13px;box-shadow:0 8px 23px #843b2520}
+.ig-offer-art-v18>figcaption{flex-basis:100%;text-align:center;font-size:12px;line-height:1.8;color:#896c56}
+.ig-solo-v18{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 25px;align-items:center;padding:23px 27px;margin-top:20px;border:1px solid #ead2ba;border-radius:17px;background:#fffaf3}
+.ig-solo-kicker-v18{font-size:14px;font-weight:700;line-height:1.8;color:#866247;margin:0 0 5px}
+.ig-solo-v18 h4{font-size:22px;font-weight:900;line-height:1.6;margin:0 0 5px}
+.ig-solo-v18>div>p:last-child{font-size:14px;color:#79604b;line-height:1.8;text-wrap:pretty}
+.ig-solo-v18 dl{display:flex;gap:25px;margin:0}
+.ig-solo-v18 dt{font-size:14px;line-height:1.7;color:#87644c}
+.ig-solo-v18 dd{font-size:24px;line-height:1.7;font-weight:800;margin:0;white-space:nowrap;color:#a63e20}
+.ig-solo-v18>.v-link{grid-column:1/-1;font-size:14px;justify-self:start}
+.ig-scope-v18{font-size:12px;line-height:1.9}
+.support-options.other-support-options-v18{grid-template-columns:repeat(3,minmax(0,1fr))}
+.visual-revision #stories-ad h3{display:block;font-size:44px;line-height:1.45;margin:9px 0 15px}
+#stories-ad h3 .story-brand-v18{display:block;font-size:16px;line-height:1.8;color:#945337;font-weight:800}
+.visual-revision #stories-ad h3 .story-channel-v18,.visual-revision #stories-ad h3 .story-ad-word-v12{font-size:inherit;line-height:inherit;color:#d7441a}
+@media(max-width:1020px){
+ .ig-recommend-v18{grid-template-columns:minmax(0,1fr) 195px;gap:22px;padding:27px}
+ .visual-revision .ig-recommend-v18 h3{font-size:28px}
+ .ig-offer-art-v18{gap:10px}
+ .ig-offer-art-v18>img:first-child{width:65px}
+ .ig-offer-art-v18>img:nth-of-type(2){width:95px}
+ .ig-solo-v18{grid-template-columns:1fr;gap:15px}
+ .ig-solo-v18 dl{gap:32px}
+ .support-options.other-support-options-v18{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+ .ig-recommend-v18{grid-template-columns:1fr;gap:24px;padding:23px 20px;border-radius:19px}
+ .visual-revision .ig-recommend-v18 h3{font-size:clamp(23px,6.6vw,26px);margin-bottom:14px}
+ .ig-recommend-tag-v18{font-size:13px;padding:4px 12px;margin-bottom:13px}
+ .ig-offer-lead-v18{font-size:14px;line-height:1.9}
+ .ig-support-points-v18{font-size:13px;gap:7px 12px;margin-block:15px}
+ .ig-service-label-v18{font-size:14px;gap:0 10px}
+ .ig-option-price-v18 strong{font-size:39px}
+ .ig-option-price-v18>span{font-size:16px}
+ .ig-total-v18{font-size:14px;gap:0 8px}
+ .ig-total-v18 b{font-size:19px}
+ .ig-initial-v18{font-size:12px;margin-bottom:16px}
+ .ig-recommend-v18 .v-button{font-size:15px;padding:12px 18px;width:100%;justify-content:center}
+ .ig-offer-art-v18{max-width:230px;margin-inline:auto;gap:10px}
+ .ig-offer-art-v18>img:first-child{width:75px}
+ .ig-offer-art-v18>img:nth-of-type(2){width:90px}
+ .ig-solo-v18{padding:20px}
+ .ig-solo-v18 h4{font-size:20px}
+ .ig-solo-v18 dl{gap:23px}
+ .ig-solo-v18 dd{font-size:23px}
+ .support-options.other-support-options-v18{grid-template-columns:1fr}
+ .visual-revision #stories-ad{display:block;position:relative;padding:22px 20px}
+ .visual-revision #stories-ad>img{position:absolute;right:18px;top:19px;width:55px;margin:0}
+ #stories-ad .member-benefit-copy-v10{container-type:normal}
+ #stories-ad .member-benefit-kicker-v10{padding-right:65px;min-height:24px}
+ .visual-revision #stories-ad h3{font-size:clamp(28px,7.4vw,34px);margin-top:6px}
+ #stories-ad h3 .story-brand-v18{font-size:14px}
+ .visual-revision #stories-ad>.icon{display:none}
+}

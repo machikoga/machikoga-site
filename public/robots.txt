@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://machikoga-e8fc9.web.app/sitemap.xml

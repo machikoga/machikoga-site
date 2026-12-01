@@ -1,0 +1,12 @@
+.direct-stories-v12 .member-benefit-copy-v10{container-type:inline-size}
+.visual-revision .member-benefit-v10.direct-stories-v12 h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;font-size:clamp(18px,7.5cqw,32px);line-height:1.5;color:#cf3b16;margin:9px 0 11px}
+.direct-stories-v12 .member-benefit-copy-v10 h3 .story-ad-word-v12{font-size:clamp(32px,12cqw,46px);line-height:1.35;font-style:normal;color:#e44316}
+.visual-revision .member-benefit-v10 .member-benefit-goal-v12{display:flex;flex-wrap:wrap;gap:0 14px;font-size:17px;font-weight:700;line-height:1.8;color:#744830;margin:0 0 14px}
+.visual-revision .direct-stories-v12 .member-benefit-method-v10{margin-bottom:10px}
+@media(max-width:680px){
+ .visual-revision .member-benefit-v10 .member-benefit-goal-v12{font-size:14px;gap:0;margin-bottom:13px}
+ .visual-revision .member-benefit-v10.direct-stories-v12 h3{gap:0 8px;margin-block:9px 11px}
+}
+@media(max-width:360px){
+ .visual-revision .member-benefit-v10 .member-benefit-goal-v12{font-size:13px}
+}

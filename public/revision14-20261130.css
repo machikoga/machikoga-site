@@ -1,0 +1,72 @@
+.paid-ad-action-v14{margin:0 0 13px;line-height:1.7}
+.paid-ad-action-v14>span{display:inline-block;background:#d74420;color:#fff;border-radius:99px;padding:8px 19px;font-size:14px;font-weight:800}
+.visual-revision .member-benefit-v10 .member-mini-note-v14{display:block;font-size:11px;line-height:1.9;color:#87634d;margin-bottom:3px}
+.member-benefit-v10 .member-mini-note-v14 .copy-unit{font-size:inherit;line-height:inherit}
+.member-brief-section-v14{padding:15px 0 25px;background:#fff}
+.member-brief-v14{border-top:1px solid #edddce;padding-top:12px;color:#7a5c48}
+.member-brief-v14>summary{font-size:13px;line-height:1.85;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.member-brief-v14>p{font-size:12px;line-height:1.95;padding-top:13px}
+.member-brief-v14 .copy-unit{display:inline-block;white-space:nowrap}
+.visual-revision .sponsor-package-v14{background:#fff0e2}
+.visual-revision .sponsor-package-v14 .sponsor-copy-v8>h2{font-size:40px;line-height:1.55}
+.sponsor-package-includes-v14{background:#fff9f3;border:1px solid #edc4a5;border-radius:18px;padding:19px;margin:22px 0 16px}
+.sponsor-package-includes-v14>div{display:flex;gap:12px;align-items:center}
+.sponsor-package-includes-v14>.package-plus-v14{display:block;color:#d74420;font-size:21px;font-weight:900;margin:2px 0 2px 8px}
+.sponsor-package-includes-v14 .icon{width:30px;height:30px;flex:none;color:#d74420}
+.sponsor-package-includes-v14 b{font-size:17px;line-height:1.8;display:block}
+.sponsor-package-includes-v14 div>span{font-size:12px;line-height:1.85;color:#886047}
+.sponsor-package-price-v14{display:flex;gap:5px;align-items:baseline;flex-wrap:wrap;color:#bd3d1b;font-weight:800;font-size:18px;margin-bottom:12px}
+.sponsor-package-price-v14 strong{font-size:46px;font-weight:900;line-height:1.5}
+.sponsor-package-v14 .v-button{white-space:normal;flex-wrap:wrap;gap:0 4px;max-width:100%;justify-content:center}
+.sponsor-package-v14 .copy-unit{display:inline-block;white-space:nowrap}
+.sponsor-banner-proof-v14{position:absolute;left:0;top:85px;width:44%;border:5px solid #fff;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 12px 25px #8c46251a}
+.sponsor-banner-proof-v14 img{display:block;width:100%;height:auto;aspect-ratio:393/550;object-fit:contain}
+.sponsor-banner-proof-v14 figcaption{font-size:11px;line-height:1.8;font-weight:800;padding:9px 5px;text-align:center;color:#734b31}
+.sponsor-set-scene-v14 .sponsor-story-mock{left:auto;right:0;top:10px;width:48%;transform:none;z-index:1}
+.sponsor-set-scene-v14 .sponsor-story-mock{container-type:inline-size}
+.sponsor-set-scene-v14 .mock-story-body{padding:10px 9px 12px}
+.sponsor-set-scene-v14 .mock-story-body>p{font-size:clamp(8px,4.5cqw,10px);line-height:1.7}
+.sponsor-set-scene-v14 .mock-story-body>strong{font-size:clamp(13px,10cqw,24px);line-height:1.45;margin:5px 0 8px;white-space:nowrap}
+.sponsor-set-scene-v14 .mock-brand{min-height:0;padding:7px 5px;gap:5px}
+.sponsor-set-scene-v14 .mock-brand>.icon{width:26px;height:26px;flex:none}
+.sponsor-set-scene-v14 .mock-brand>span{font-size:clamp(10px,7cqw,17px);line-height:1.45}
+.sponsor-set-scene-v14 .mock-action{font-size:clamp(9px,5cqw,12px);padding:6px 8px;gap:4px;margin-top:8px}
+.sponsor-main-v8>.sponsor-set-scene-v14{height:580px}
+.sponsor-main-v8 .sponsor-set-scene-v14 .sponsor-guide-v8{width:110px!important;right:35%!important;bottom:0!important}
+.visual-revision .sponsor-strip .sponsor-set-teaser-v14{background:#fff0e2;border-color:#efbd97}
+.visual-revision .sponsor-strip .sponsor-set-teaser-v14 h3{font-size:32px;line-height:1.5}
+.sponsor-set-teaser-v14 .banner-text>p .copy-unit{display:inline-block;white-space:nowrap}
+.banner-art-export .sponsor-set-teaser-v14{background:#fff0e2}
+.banner-art-export .sponsor-set-teaser-v14 h3{font-size:36px;line-height:1.45}
+.banner-art-export .sponsor-set-teaser-v14 .banner-kicker{font-size:14px}
+.choice-set .copy-unit{display:inline-block;white-space:nowrap}
+@media(max-width:1020px){
+ .visual-revision .sponsor-package-v14 .sponsor-copy-v8>h2{font-size:30px}
+ .sponsor-package-includes-v14{padding:16px}
+ .sponsor-package-includes-v14 b{font-size:15px}
+ .sponsor-package-price-v14 strong{font-size:39px}
+ .visual-revision .sponsor-strip .sponsor-set-teaser-v14 h3{font-size:27px}
+}
+@media(max-width:680px){
+ .visual-revision .member-benefit-v10 .member-mini-note-v14{font-size:10px}
+ .paid-ad-action-v14>span{font-size:12px;padding:7px 15px}
+ .member-brief-v14>summary{font-size:12px}
+ .member-brief-v14>p{font-size:11px}
+ .visual-revision .sponsor-package-v14 .sponsor-copy-v8>h2{font-size:26px}
+ .sponsor-package-includes-v14 b{font-size:16px}
+ .sponsor-package-price-v14{font-size:16px}
+ .sponsor-package-price-v14 strong{font-size:40px}
+ .sponsor-package-includes-v14 .icon{width:26px;height:26px}
+ .sponsor-banner-proof-v14{top:70px;border-width:4px;border-radius:13px}
+ .sponsor-banner-proof-v14 figcaption{font-size:9px;padding:7px 2px}
+ .sponsor-main-v8>.sponsor-set-scene-v14{height:435px}
+ .sponsor-main-v8 .sponsor-set-scene-v14 .sponsor-guide-v8{width:85px!important;bottom:0!important}
+ .sponsor-set-scene-v14 .sponsor-story-mock{width:48%;top:9px}
+ .visual-revision .sponsor-strip .sponsor-set-teaser-v14 h3{font-size:22px}
+ .visual-revision .ad-choice.choice-set h3{font-size:19px}
+}
+@media(max-width:360px){
+ .visual-revision .sponsor-package-v14 .sponsor-copy-v8>h2{font-size:24px}
+ .visual-revision .sponsor-strip .sponsor-set-teaser-v14 h3{font-size:20px}
+ .visual-revision .ad-choice.choice-set h3{font-size:17px}
+}

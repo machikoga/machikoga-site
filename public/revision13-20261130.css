@@ -1,0 +1,101 @@
+.visual-revision .direct-stories-v12 .member-contract-v13{display:block;border-left:3px solid #e96b38;padding-left:12px;margin:0 0 12px;line-height:1.8}
+.visual-revision .member-benefit-v10 .member-contract-label-v13{display:block;font-size:12px;line-height:1.85;font-weight:800;color:#8c4b2d}
+.visual-revision .member-benefit-v10 .member-contract-detail-v13{display:block;font-size:13px;line-height:1.85;color:#744830}
+.visual-revision .member-terms-v13 h2{font-size:34px;line-height:1.6}
+.visual-revision .member-terms-v13 h2 em{font-size:inherit}
+.member-terms-v13 h2 .copy-unit{display:inline-block;white-space:nowrap;font-size:inherit;line-height:inherit}
+.visual-revision .member-terms-v13 .included-fee-label-v13{font-size:14px;line-height:1.8}
+.success-section-v13 .success-frame-v13{padding:34px;border:1px solid #edcdb3;border-radius:26px;background:#fffaf5}
+.visual-revision .success-frame-v13 .v-heading h2{font-size:34px;line-height:1.6}
+.success-frame-v13 .copy-unit{display:inline-block;white-space:nowrap}
+.visual-revision .success-frame-v13 .v-heading>p:last-child{font-size:15px}
+.visual-revision .local-results-title-v13{font-size:21px;margin:25px 0 16px}
+.case-feature-grid-v13{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.case-feature-v13{padding:20px 17px;background:#fff;border:1px solid #efceb3;border-radius:18px;min-width:0}
+.case-feature-top-v13{display:flex;align-items:center;gap:8px}
+.case-feature-top-v13>.icon{width:25px;height:25px;color:#dc4b23;flex:none}
+.visual-revision .case-feature-top-v13 h4{font-size:18px;line-height:1.6;margin:0}
+.case-service-v13{font-size:11px!important;line-height:1.8;color:#8b6249;margin-top:6px}
+.case-period-v13{font-size:12px;line-height:1.8;margin-top:15px;font-weight:700}
+.case-number-v13{display:block;font-size:30px;font-weight:900;line-height:1.45;color:#d3411c;margin-block:5px 10px}
+.case-feature-v13[data-result="cafe"] .case-number-v13>.copy-unit:first-child{display:block;font-size:12px;line-height:1.9}
+.case-detail-v13{font-size:12px;line-height:1.85;color:#77533c}
+.case-more-v13{margin-top:23px}
+.case-more-v13>summary{cursor:pointer;list-style:none;font-size:14px;font-weight:800;color:#bd3f1e;text-decoration:underline;text-underline-offset:5px;padding-block:8px}
+.case-more-v13>summary::-webkit-details-marker{display:none}
+.case-more-grid-v13{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:17px}
+.case-more-item-v13{min-width:0;padding:19px;background:#fff;border:1px solid #efd7c3;border-radius:14px}
+.visual-revision .case-more-item-v13 h4{font-size:17px;line-height:1.6}
+.case-more-item-v13>strong{display:block;font-size:19px;line-height:1.7;color:#bc3d1c;margin-top:8px}
+.case-more-item-v13>p:last-child{font-size:12px;line-height:1.85;margin-top:6px}
+.case-source-note-v13{font-size:11px;line-height:1.9;color:#87644f;margin-top:18px}
+.political-support-v13{display:flex;align-items:center;gap:18px;border-top:1px solid #ead1bd;margin:25px 0 20px;padding-top:24px}
+.political-support-v13>.icon{width:38px;height:38px;color:#d34821;flex:none}
+.political-support-v13 .v-kicker{font-size:13px;margin:0 0 6px}
+.visual-revision .political-support-v13 h3{font-size:25px;line-height:1.6;margin:0}
+.production-invite-inner-v13{display:grid;grid-template-columns:.7fr 1.3fr;gap:55px;align-items:center}
+.production-invite-inner-v13>img{width:100%;max-width:340px;margin:auto}
+.visual-revision .production-invite-inner-v13 h2{font-size:35px;line-height:1.6;margin:12px 0 20px}
+.production-invite-inner-v13 .copy-unit{display:inline-block;white-space:nowrap}
+.production-invite-inner-v13 p{font-size:16px;line-height:1.9}
+.production-price-v13{display:flex;flex-wrap:wrap;gap:8px 18px;margin:21px 0 10px}
+.production-price-v13>span{display:flex;flex-wrap:wrap;gap:0 7px;font-size:17px;line-height:1.8;font-weight:800;color:#ad3e1d}
+.production-invite-inner-v13 .v-note{font-size:12px;line-height:1.9}
+.production-invite-inner-v13 .v-button{margin-top:22px}
+.production-invite-inner-v13 .v-link{display:block;margin-top:15px;font-size:13px}
+@media(max-width:1100px){.case-feature-grid-v13{grid-template-columns:repeat(2,minmax(0,1fr))}.case-more-grid-v13{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1020px){
+ .success-section-v13 .success-frame-v13{padding:27px}
+ .visual-revision .success-frame-v13 .v-heading h2{font-size:29px}
+ .visual-revision .member-terms-v13 h2{font-size:29px}
+ .visual-revision .member-benefit-v10 .member-contract-label-v13{font-size:11px}
+ .visual-revision .member-benefit-v10 .member-contract-detail-v13{font-size:12px}
+ .production-invite-inner-v13{gap:28px}
+ .visual-revision .production-invite-inner-v13 h2{font-size:29px}
+}
+@media(max-width:680px){
+ .visual-revision .direct-stories-v12 .member-contract-v13{padding-left:9px;border-width:2px}
+ .visual-revision .member-benefit-v10 .member-contract-label-v13{font-size:10px}
+ .visual-revision .member-benefit-v10 .member-contract-detail-v13{font-size:11px}
+ .visual-revision .member-terms-v13 h2{font-size:25px}
+ .success-section-v13 .success-frame-v13{padding:23px 17px;border-radius:20px}
+ .visual-revision .success-frame-v13 .v-heading h2{font-size:25px}
+ .visual-revision .success-frame-v13 .v-heading>p:last-child{font-size:13px}
+ .visual-revision .local-results-title-v13{font-size:19px;margin:22px 0 14px}
+ .case-feature-grid-v13{gap:11px}
+ .case-feature-v13{padding:15px 11px;border-radius:14px}
+ .case-feature-top-v13{gap:5px;flex-wrap:wrap}
+ .case-feature-top-v13>.icon{width:21px;height:21px}
+ .visual-revision .case-feature-top-v13 h4{font-size:16px}
+ .case-service-v13{font-size:10px!important;line-height:1.8}
+ .case-period-v13{font-size:10px;margin-top:12px}
+ .case-number-v13{font-size:clamp(22px,6vw,30px)}
+ .case-feature-v13[data-result="cafe"] .case-number-v13>.copy-unit:first-child{font-size:10px}
+ .case-detail-v13{font-size:10px;line-height:1.9}
+ .case-more-v13>summary{font-size:13px}
+ .case-more-grid-v13{grid-template-columns:1fr}
+ .case-source-note-v13{font-size:10px}
+ .political-support-v13{gap:13px;padding-top:21px;margin-top:22px}
+ .political-support-v13>.icon{width:31px;height:31px}
+ .visual-revision .political-support-v13 h3{font-size:21px}
+ .political-support-v13 .v-kicker{font-size:11px}
+ .success-frame-v13>.v-link{font-size:12px}
+ .production-invite-inner-v13{grid-template-columns:1fr;gap:24px}
+ .production-invite-inner-v13>div{order:-1}
+ .production-invite-inner-v13>img{max-width:220px}
+ .visual-revision .production-invite-inner-v13 h2{font-size:26px}
+ .production-invite-inner-v13 p{font-size:14px}
+ .production-price-v13{gap:8px}
+ .production-price-v13>span{font-size:16px}
+ .production-invite-inner-v13 .v-button{font-size:14px}
+ .production-invite-inner-v13 .v-note{font-size:11px}
+}
+@media(max-width:360px){
+ .success-section-v13 .success-frame-v13{padding:20px 13px}
+ .visual-revision .success-frame-v13 .v-heading h2{font-size:23px}
+ .case-feature-v13{padding:13px 9px}
+ .visual-revision .case-feature-top-v13 h4{font-size:15px}
+ .case-number-v13{font-size:21px}
+ .visual-revision .political-support-v13 h3{font-size:19px}
+ .visual-revision .production-invite-inner-v13 h2{font-size:24px}
+}

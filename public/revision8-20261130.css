@@ -1,0 +1,246 @@
+/* The Instagram service occupies its own row; the lecture and support stay below. */
+.visual-revision .service-banners>.picture-banner.banner-instagram{
+  grid-column:1/-1;--instagram-card-height:460px;
+}
+.visual-revision .service-banners>.banner-instagram .banner-text{padding:42px 28px 42px 42px}
+.visual-revision .service-banners>.banner-instagram h3{font-size:38px;line-height:1.5}
+.visual-revision .service-banners>.banner-instagram p{font-size:19px;line-height:1.9}
+.visual-revision .service-banners>.banner-instagram .banner-kicker{font-size:15px}
+.visual-revision .service-banners>.banner-instagram .banner-action{font-size:15px;padding:11px 23px}
+.visual-revision .service-banners>.banner-instagram .banner-small-buru{width:180px;left:-210px;right:auto}
+.visual-revision .service-banners>.banner-lesson{min-height:340px}
+
+.compact-experience-v8{padding-block:40px;background:#fff9f0}
+.experience-row-v8{display:grid;grid-template-columns:190px minmax(0,1fr);align-items:center;gap:35px}
+.experience-row-v8 h2{font-size:32px;line-height:1.5;font-weight:900}
+.experience-item-v8{display:flex;gap:22px;align-items:center;padding:25px 30px;background:#fff;border:1px solid #efd2b9;border-radius:20px}
+.experience-item-v8>.icon{width:45px;height:45px;color:#ca4a27}
+.experience-item-v8 p{font-size:13px;color:#9f5737;font-weight:700;margin-bottom:6px}
+.visual-revision .experience-item-v8 h3{font-size:27px;font-weight:900;line-height:1.65}
+
+/* A regional sponsor receives a clear recurring PR offer, with a labeled mockup. */
+.sponsor-teaser-v8 .banner-text{min-width:0}
+.sponsor-teaser-v8 .banner-kicker{font-size:15px;line-height:1.8}
+.sponsor-teaser-v8 .banner-text>p{font-size:18px;line-height:1.8}
+.sponsor-teaser-rate{display:flex;flex-wrap:wrap;gap:8px 25px;margin-top:17px;color:#785026;font-size:15px;line-height:1.8}
+.sponsor-teaser-rate>span{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.sponsor-teaser-rate b{font-size:23px;color:#a84620;font-weight:900}
+.sponsor-teaser-rate strong{font-size:24px;color:#a84620;font-weight:900}
+.sponsor-teaser-rate small{font-size:11px;white-space:nowrap}
+.visual-revision .sponsor-strip .sponsor-teaser-v8{min-height:440px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);background:#fff0ba;padding:0 24px;border:1px solid #efd28d}
+.visual-revision .sponsor-strip .sponsor-teaser-v8 .banner-text{padding:30px 10px}
+.visual-revision .sponsor-strip .sponsor-teaser-v8 h3{font-size:36px;margin-block:13px 16px}
+.sponsor-teaser-v8 .banner-art{border-radius:0;background:transparent;overflow:visible}
+.sponsor-scene-v8{position:relative;min-width:0;width:100%;height:445px;isolation:isolate}
+.sponsor-scene-v8:before{content:"";position:absolute;z-index:-1;width:93%;aspect-ratio:1;border-radius:50%;background:#ffdfa4;left:4%;top:15px}
+.sponsor-story-mock{position:absolute;left:6%;top:10px;width:225px;aspect-ratio:9/16;border:6px solid #fff;border-radius:24px;overflow:hidden;background:#fff7e6;box-shadow:0 16px 30px #8c46251a;transform:rotate(-4deg)}
+.sponsor-story-mock{display:flex;flex-direction:column}
+.mock-progress{display:flex;gap:3px;padding:8px 9px 0}
+.mock-progress i{height:2px;flex:1;background:#ddb88f;border-radius:5px}
+.mock-account{display:flex;align-items:center;gap:8px;padding:10px 12px}
+.mock-account>img{width:29px;height:29px;object-fit:contain;border:1px solid #e3b47f;border-radius:50%;background:#fff}
+.mock-account b{display:block;font-size:10px;line-height:1.5;color:#6b452c}
+.mock-account small{display:block;font-size:8px;line-height:1.5;color:#967151}
+.mock-story-body{text-align:center;padding:12px 13px 20px}
+.mock-progress,.mock-account{flex:none}
+.mock-story-body{display:flex;flex:1;min-height:0;flex-direction:column}
+.sponsor-story-mock .mock-story-body>p{font-size:10px;font-weight:700;color:#976738;line-height:1.8}
+.mock-story-body>strong{display:block;font-family:"Hiragino Sans",sans-serif;font-size:22px;font-weight:900;color:#b74b21;line-height:1.5;margin:5px 0 13px}
+.mock-brand{min-height:104px;background:#fff;border:1px dashed #dba366;border-radius:13px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.mock-brand>.icon{width:29px;height:29px;color:#c47f42}
+.mock-brand>span{font-size:16px;font-weight:900;line-height:1.5;color:#4b392a}
+.mock-brand{flex:1}
+.mock-brand>.icon{width:40px;height:40px}
+.mock-story-body .mock-message{font-size:11px;font-weight:700;margin-top:12px}
+.mock-action{display:inline-flex;gap:8px;align-items:center;border-radius:100px;background:#c64b25;color:#fff;font-size:11px;font-weight:800;padding:8px 14px;margin-top:13px}
+.mock-action>.icon{width:13px;height:13px}
+.mock-action{align-self:center;flex:none}
+.sponsor-guide-v8{position:absolute!important;right:0!important;bottom:10px!important;left:auto!important;top:auto!important;width:170px!important;height:auto!important;max-height:300px;object-fit:contain!important;transform:none!important;z-index:2}
+.sponsor-renewal-v8{background:#fff0c1;padding-block:65px}
+.sponsor-main-v8{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:55px;align-items:center}
+.sponsor-copy-v8>h2{font-size:42px;line-height:1.5;margin:14px 0 21px;font-weight:900}
+.sponsor-copy-v8 h2 em{font-style:normal;color:#b74621}
+.sponsor-copy-v8 .v-lead{font-size:17px;line-height:1.9}
+.sponsor-main-v8>.sponsor-scene-v8{height:495px}
+.sponsor-main-v8 .sponsor-story-mock{width:255px}
+.sponsor-main-v8 .sponsor-guide-v8{width:195px!important;bottom:0!important}
+.sponsor-main-v8 .mock-story-body{padding-top:18px}
+.sponsor-main-v8 .mock-story-body>strong{font-size:25px;margin-bottom:18px}
+.sponsor-main-v8 .mock-brand{min-height:126px}
+.sponsor-main-v8 .mock-brand>span{font-size:19px}
+.sponsor-main-v8 .mock-message{font-size:13px;margin-top:16px}
+.sponsor-main-v8 .mock-action{font-size:12px;margin-top:17px;padding:9px 18px}
+.sponsor-offer-v8{display:grid;grid-template-columns:1fr 1fr;gap:20px;background:#fffaf0;border:1px solid #e9be71;border-radius:18px;margin:25px 0 17px;padding:20px}
+.sponsor-offer-v8>div>span{display:block;font-size:13px;color:#8c6236;font-weight:700}
+.sponsor-offer-v8 p{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;line-height:1.5;color:#a9431c;margin-top:6px}
+.sponsor-offer-v8 strong{font-size:35px;font-weight:900;white-space:nowrap}
+.sponsor-offer-v8 b{font-size:18px}
+.sponsor-offer-v8 small{font-size:11px;color:#826246}
+.sponsor-value-v8{font-size:15px;line-height:1.9;color:#6f513a;margin:17px 0 23px}
+.sponsor-proof-v8{display:inline-flex;gap:9px;align-items:center;font-size:13px;font-weight:700;color:#a14b27;text-decoration:underline;text-underline-offset:4px;line-height:1.7}
+.sponsor-proof-v8>.icon{width:15px;height:15px}
+.sponsor-benefit-grid-v8{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin-top:47px}
+.sponsor-benefit-grid-v8 article{background:#fffaf0;border-radius:18px;padding:27px 25px}
+.sponsor-benefit-grid-v8 .icon{width:37px;height:37px;color:#c9552d;margin-bottom:15px}
+.visual-revision .sponsor-benefit-grid-v8 h3{font-size:22px;line-height:1.6;margin-bottom:12px}
+.sponsor-benefit-grid-v8 p{font-size:15px;line-height:1.9;color:#76553b}
+.sponsor-fit-v8{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:35px;padding-top:30px;border-top:1px solid #dfb96d}
+.visual-revision .sponsor-fit-v8 h3{font-size:21px;margin-bottom:12px;line-height:1.6}
+.sponsor-fit-v8 p{font-size:14px;line-height:1.95;color:#76583d}
+.sponsor-member-v8{padding:23px 27px;border-radius:16px;background:#ffe2a1;margin-top:30px}
+.visual-revision .sponsor-member-v8 h3{font-size:20px;margin-bottom:8px}
+.sponsor-member-v8 p{font-size:14px;line-height:1.9;color:#765335}
+.sponsor-final-v8{text-align:center;margin-top:32px}
+.sponsor-final-v8>p{font-size:16px;font-weight:700;margin-bottom:16px}
+
+/* Reusable sponsor image at the established 1200 x 500 export size. */
+.banner-art-export .sponsor-teaser-v8{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);padding:0 20px;background:#fff0ba}
+.banner-art-export .sponsor-teaser-v8 .banner-text{padding:22px 12px 22px 32px}
+.banner-art-export .sponsor-teaser-v8 h3{font-size:40px;line-height:1.25;margin:8px 0 10px}
+.banner-art-export .sponsor-teaser-v8 .banner-kicker{font-size:16px;line-height:1.6}
+.banner-art-export .sponsor-teaser-v8 .banner-text>p{font-size:18px;line-height:1.65}
+.banner-art-export .sponsor-teaser-rate{font-size:14px;line-height:1.5;margin-top:10px;gap:3px 25px}
+.banner-art-export .sponsor-teaser-rate strong{font-size:25px}
+.banner-art-export .sponsor-teaser-rate b{font-size:25px}
+.banner-art-export .sponsor-teaser-rate small{font-size:12px}
+.banner-art-export .sponsor-teaser-v8 .banner-action{font-size:16px;line-height:1.5;padding:8px 22px;margin-top:13px}
+.banner-art-export .sponsor-scene-v8{height:500px}
+.banner-art-export .sponsor-story-mock{width:255px;top:15px}
+.banner-art-export .sponsor-guide-v8{width:205px!important;bottom:5px!important}
+
+@media(min-width:681px) and (max-width:1020px){
+ .visual-revision .service-banners>.picture-banner.banner-instagram{--instagram-card-height:420px}
+ .visual-revision .service-banners>.banner-instagram h3{font-size:32px}
+ .visual-revision .service-banners>.banner-instagram .banner-text{padding-left:32px}
+ .visual-revision .service-banners>.banner-instagram p{font-size:18px}
+ .visual-revision .service-banners>.banner-instagram .banner-small-buru{width:140px;left:-165px}
+ .experience-row-v8{grid-template-columns:140px minmax(0,1fr);gap:25px}
+ .visual-revision .experience-item-v8 h3{font-size:24px}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8{min-height:430px;grid-template-columns:1.15fr 1fr;padding-inline:17px}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8 h3{font-size:29px}
+ .sponsor-teaser-v8 .banner-kicker{font-size:12px}
+ .sponsor-teaser-v8 .banner-text>p{font-size:14px}
+ .sponsor-teaser-rate{font-size:13px;display:grid;gap:5px}
+ .sponsor-teaser-rate strong{font-size:23px}
+ .sponsor-teaser-rate b{font-size:21px}
+ .sponsor-scene-v8{height:410px}
+ .sponsor-story-mock{width:190px;left:0;top:25px}
+ .sponsor-guide-v8{width:130px!important;bottom:0!important}
+ .mock-story-body{padding:9px}
+ .mock-story-body>strong{font-size:20px}
+ .mock-brand{min-height:92px;padding:9px 6px}
+ .mock-brand>span{font-size:14px}
+ .mock-story-body .mock-message{font-size:10px;margin-top:9px}
+ .mock-action{font-size:9px;padding:6px 12px;margin-top:8px}
+ .sponsor-main-v8{gap:25px;grid-template-columns:1.2fr 1fr}
+ .sponsor-copy-v8>h2{font-size:33px}
+ .sponsor-copy-v8 .v-lead{font-size:15px}
+ .sponsor-main-v8 .sponsor-story-mock{width:220px;top:30px}
+ .sponsor-main-v8>.sponsor-scene-v8{height:475px}
+ .sponsor-main-v8 .sponsor-guide-v8{width:140px!important}
+ .sponsor-main-v8 .mock-story-body>strong{font-size:21px;margin-bottom:12px}
+ .sponsor-main-v8 .mock-brand{min-height:112px}
+ .sponsor-main-v8 .mock-brand>span{font-size:17px}
+ .sponsor-main-v8 .mock-message{font-size:11px}
+ .sponsor-main-v8 .mock-action{font-size:11px;padding:8px 13px}
+ .sponsor-offer-v8{gap:12px;padding:17px 15px}
+ .sponsor-offer-v8 strong{font-size:28px}
+ .sponsor-offer-v8>div>span{font-size:11px}
+ .sponsor-benefit-grid-v8{gap:18px}
+ .sponsor-benefit-grid-v8 article{padding:23px 20px}
+ .visual-revision .sponsor-benefit-grid-v8 h3{font-size:20px}
+ .sponsor-benefit-grid-v8 p{font-size:14px}
+}
+@media(max-width:680px){
+ .visual-revision .service-banners>.picture-banner.banner-instagram{--instagram-card-height:clamp(340px,75vw,460px)}
+ .visual-revision .service-banners>.banner-instagram .banner-text{padding:24px 5px 24px 23px}
+ .visual-revision .service-banners>.banner-instagram h3{font-size:24px}
+ .visual-revision .service-banners>.banner-instagram p{font-size:14px}
+ .visual-revision .service-banners>.banner-instagram .banner-kicker{font-size:10px}
+ .visual-revision .service-banners>.banner-instagram .banner-action{font-size:12px;padding:8px 16px}
+ .visual-revision .service-banners>.banner-instagram .banner-small-buru{width:40px;left:-42px}
+ .visual-revision .service-banners>.banner-lesson{min-height:235px}
+ .compact-experience-v8{padding-block:30px}
+ .experience-row-v8{grid-template-columns:1fr;gap:16px}
+ .experience-row-v8 h2{font-size:26px}
+ .experience-row-v8 .v-kicker{font-size:12px}
+ .experience-item-v8{gap:15px;padding:20px}
+ .experience-item-v8>.icon{width:33px;height:33px}
+ .visual-revision .experience-item-v8 h3{font-size:21px}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8{grid-template-columns:1fr;min-height:0;padding:22px 22px 0}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8 .banner-text{padding:0 0 12px}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8 h3{font-size:29px;margin:12px 0}
+ .sponsor-teaser-v8 .banner-kicker{font-size:12px}
+ .sponsor-teaser-v8 .banner-text>p{font-size:14px}
+ .sponsor-teaser-rate{display:grid;gap:3px;margin-top:13px;font-size:14px}
+ .sponsor-teaser-rate b{font-size:22px}
+ .sponsor-teaser-rate strong{font-size:24px}
+ .sponsor-teaser-v8 .banner-action{font-size:12px;margin-top:18px}
+ .sponsor-scene-v8{height:350px;max-width:340px;margin-inline:auto}
+ .sponsor-story-mock{width:180px;top:5px;left:7%}
+ .sponsor-guide-v8{width:120px!important;bottom:0!important;right:-3px!important}
+ .mock-account{padding:7px 8px;gap:6px}
+ .mock-account>img{width:24px;height:24px}
+ .mock-account b{font-size:9px}
+ .mock-story-body{padding:6px 9px 12px}
+ .sponsor-story-mock .mock-story-body>p{font-size:8px}
+ .mock-story-body>strong{font-size:18px;margin:4px 0 9px}
+ .mock-brand{min-height:85px;padding:7px;gap:4px}
+ .mock-brand>.icon{width:24px;height:24px}
+ .mock-brand>span{font-size:13px}
+ .mock-story-body .mock-message{font-size:9px;margin-top:8px}
+ .mock-action{font-size:9px;padding:6px 10px;margin-top:9px}
+ .sponsor-renewal-v8{padding-block:40px}
+ .sponsor-main-v8{grid-template-columns:1fr;gap:25px}
+ .sponsor-copy-v8>h2{font-size:29px;margin-block:12px 18px}
+ .sponsor-copy-v8 .v-lead{font-size:15px}
+ .sponsor-offer-v8{gap:13px;padding:18px 15px;margin-top:22px}
+ .sponsor-offer-v8>div>span{font-size:11px}
+ .sponsor-offer-v8 strong{font-size:27px}
+ .sponsor-offer-v8 b{font-size:15px}
+ .sponsor-offer-v8 small{font-size:10px}
+ .sponsor-value-v8{font-size:14px}
+ .sponsor-main-v8>.sponsor-scene-v8{height:425px;max-width:340px}
+ .sponsor-main-v8 .sponsor-story-mock{width:220px;left:3%;top:10px}
+ .sponsor-main-v8 .sponsor-guide-v8{width:130px!important;bottom:0!important}
+ .sponsor-main-v8 .mock-story-body{padding:12px 11px}
+ .sponsor-main-v8 .mock-story-body>strong{font-size:22px;margin-bottom:13px}
+ .sponsor-main-v8 .mock-brand{min-height:110px}
+ .sponsor-main-v8 .mock-brand>span{font-size:17px}
+ .sponsor-main-v8 .mock-message{font-size:11px;margin-top:12px}
+ .sponsor-main-v8 .mock-action{font-size:11px;padding:8px 13px;margin-top:13px}
+ .sponsor-benefit-grid-v8{grid-template-columns:1fr;gap:17px;margin-top:28px}
+ .sponsor-benefit-grid-v8 article{padding:24px}
+ .visual-revision .sponsor-benefit-grid-v8 h3{font-size:22px}
+ .sponsor-benefit-grid-v8 p{font-size:15px}
+ .sponsor-fit-v8{grid-template-columns:1fr;gap:24px;margin-top:27px}
+ .visual-revision .sponsor-fit-v8 h3{font-size:20px}
+ .sponsor-fit-v8 p{font-size:14px}
+ .sponsor-member-v8{padding:20px;margin-top:25px}
+ .visual-revision .sponsor-member-v8 h3{font-size:18px}
+ .sponsor-member-v8 p{font-size:13px}
+ .sponsor-final-v8>p{font-size:14px;text-wrap:pretty}
+}
+@media(max-width:360px){
+ .visual-revision .service-banners>.picture-banner.banner-instagram{--instagram-card-height:280px}
+ .visual-revision .service-banners>.banner-instagram h3{font-size:20px}
+ .visual-revision .service-banners>.banner-instagram p{font-size:13px}
+ .visual-revision .service-banners>.banner-instagram .banner-action{font-size:11px;padding:8px 13px}
+ .visual-revision .service-banners>.banner-instagram .banner-small-buru{width:28px;left:-30px}
+ .visual-revision .experience-item-v8 h3{font-size:18px}
+ .experience-item-v8{padding:18px;gap:12px}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8{padding:20px 17px 0}
+ .visual-revision .sponsor-strip .sponsor-teaser-v8 h3{font-size:26px}
+ .sponsor-teaser-v8 .banner-text>p{font-size:12px}
+ .sponsor-scene-v8{height:330px}
+ .sponsor-story-mock{width:165px;left:0}
+ .sponsor-guide-v8{width:100px!important}
+ .sponsor-main-v8 .sponsor-story-mock{width:200px;left:0}
+ .sponsor-main-v8 .sponsor-guide-v8{width:110px!important}
+ .sponsor-main-v8>.sponsor-scene-v8{height:395px}
+ .sponsor-copy-v8>h2{font-size:27px}
+ .sponsor-offer-v8{padding:15px 12px;gap:9px}
+ .sponsor-offer-v8 strong{font-size:24px}
+ .sponsor-offer-v8 small{font-size:9px}
+ .sponsor-copy-v8 .v-lead{font-size:14px}
+}
