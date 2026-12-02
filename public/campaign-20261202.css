@@ -1,0 +1,37 @@
+/* Campaign announcements for Navimachi and local advertising. */
+.campaign-notice-v24{background:#d3431d;color:#fff;border-bottom:5px solid #f7b779}
+.campaign-notice-v24>.wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:25px}
+.campaign-notice-copy-v24{min-width:0}
+.campaign-notice-v24 .campaign-service-v24{display:inline-block;margin:0 0 8px;padding:3px 11px;border:1px solid #ffffff80;border-radius:100px;color:#fff;font-size:13px;line-height:1.7;font-weight:900;letter-spacing:.06em}
+.campaign-notice-title-v24{display:block;color:#fff;font-size:clamp(30px,3.5vw,44px);line-height:1.4;font-weight:900;letter-spacing:.02em}
+.campaign-notice-title-v24>span{display:inline-block;white-space:nowrap}
+.campaign-notice-v24 .campaign-notice-description-v24{margin:6px 0 0;color:#fff;font-size:15px;line-height:1.8;font-weight:700}
+.campaign-notice-link-v24{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:50px;padding:13px 23px;border-radius:100px;background:#fff;color:#a33114;font-size:15px;line-height:1.6;font-weight:900;text-decoration:none;white-space:nowrap;box-shadow:0 4px 0 #84210f35}
+.campaign-notice-link-v24:hover{background:#fff2df}
+.visual-revision .campaign-rate-label-v24{display:inline-block;margin:0 0 16px;padding:12px 20px;border-radius:12px;background:#d3431d;color:#fff;font-size:26px;line-height:1.5;font-weight:900;letter-spacing:0}
+.campaign-rate-label-v24>span{display:inline-block;white-space:nowrap}
+.campaign-rate-label-v24>small{display:inline-block;margin-left:14px;font-size:13px;font-weight:700;white-space:nowrap}
+.visual-revision .campaign-home-label-v24{display:inline-block;max-width:100%;margin:0 0 18px;padding:10px 15px;border:2px solid #df5428;border-radius:10px;background:#fff0dc;color:#b43814;font-size:22px;line-height:1.6;font-weight:900;letter-spacing:0}
+.campaign-home-label-v24>span{display:inline-block;white-space:nowrap}
+@media(max-width:850px){
+ .campaign-notice-v24>.wrap{gap:18px;padding-block:22px}
+ .campaign-notice-link-v24{font-size:13px;padding-inline:17px}
+ .visual-revision .campaign-rate-label-v24{font-size:24px}
+ .visual-revision .campaign-home-label-v24{font-size:20px}
+}
+@media(max-width:680px){
+ .campaign-notice-v24>.wrap{display:block;padding-block:23px}
+ .campaign-notice-title-v24{font-size:30px;line-height:1.45}
+ .campaign-notice-v24 .campaign-service-v24{font-size:12px;margin-bottom:8px}
+ .campaign-notice-v24 .campaign-notice-description-v24{font-size:14px}
+ .campaign-notice-link-v24{font-size:14px;min-height:45px;margin-top:16px;padding:11px 18px}
+ .visual-revision .campaign-rate-label-v24{font-size:21px;line-height:1.6;padding:10px 15px;margin-bottom:14px}
+ .campaign-rate-label-v24>small{display:block;font-size:12px;margin:3px 0 0}
+ .visual-revision .campaign-home-label-v24{font-size:19px;line-height:1.6;padding:9px 12px;margin-bottom:15px}
+}
+@media(max-width:360px){
+ .campaign-notice-title-v24{font-size:28px}
+ .campaign-notice-v24 .campaign-notice-description-v24{font-size:13px}
+ .visual-revision .campaign-rate-label-v24{font-size:20px;padding-inline:12px}
+ .visual-revision .campaign-home-label-v24{font-size:18px;padding-inline:10px}
+}
