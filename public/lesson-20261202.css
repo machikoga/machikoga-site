@@ -9,9 +9,6 @@
 .lesson-intro .v-heading{margin-bottom:22px}
 .lesson-intro .v-heading h2{font-size:clamp(26px,2.5vw,36px);line-height:1.5}
 .lesson-intro .v-heading>p:last-child{font-size:15px}
-.lesson-instructor-record{display:flex;align-items:center;gap:16px;padding:16px 18px;border-left:4px solid #d94b27;background:#fff5eb;border-radius:0 12px 12px 0}
-.lesson-instructor-record .v-tag{flex-shrink:0;margin:0;background:#fff}
-.lesson-instructor-record p{margin:0;font-size:15px;line-height:1.8}
 .lesson-intro .lesson-types{gap:10px;margin:22px 0}
 .lesson-intro .lesson-types>span{font-size:16px;gap:12px}
 .lesson-intro .lesson-types .icon{width:25px;height:25px}
@@ -25,7 +22,21 @@
 .lesson-intro .v-heading h2{font-size:26px}
 .lesson-intro .v-heading br{display:none}
 .lesson-intro .v-heading h2 br{display:block}
-.lesson-instructor-record{display:block;padding:14px}
-.lesson-instructor-record p{margin-top:8px;font-size:14px}
 .lesson-intro .v-button{font-size:14px}
 }
+
+/* 内容を知った後に、登壇風景と実績で依頼のイメージを伝える。 */
+.lesson-experience{background:#fff5e9}
+.lesson-experience .v-heading{max-width:840px}
+.lesson-experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.lesson-experience figure{margin:0}
+.lesson-experience figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.lesson-experience figcaption{font-size:12px;text-align:center;color:#775b4b;margin-top:12px}
+.lesson-credentials{background:#fff;border-radius:20px;padding:28px 32px}
+.lesson-credentials h3{font-size:18px;margin:0 0 22px;color:#b64023}
+.lesson-credentials article+article{border-top:1px solid #efdfd1;margin-top:20px;padding-top:20px}
+.lesson-credentials article>span{font-size:12px;color:#9b593c}
+.lesson-credentials h4{font-size:18px;line-height:1.65;margin:5px 0}
+.lesson-credentials article p{font-size:15px;line-height:1.8;margin:0}
+.lesson-experience-note{font-size:14px;line-height:1.9;margin-top:28px;color:#775b4b}
+@media(max-width:800px){.lesson-experience-grid{grid-template-columns:1fr;gap:26px}.lesson-experience figure{max-width:520px;margin-inline:auto}.lesson-credentials{padding:24px}.lesson-credentials h4{font-size:17px}}
