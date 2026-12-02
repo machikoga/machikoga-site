@@ -1,4 +1,8 @@
 /* Campaign announcements for Navimachi and local advertising. */
+.visual-revision .header .brand strong{font-weight:900;-webkit-text-stroke:.25px currentColor}
+.visual-revision .campaign-home-label-v24>span,
+.visual-revision .campaign-notice-title-v24>span,
+.visual-revision .campaign-rate-label-v24>span{font-weight:900;-webkit-text-stroke:.25px currentColor}
 .campaign-notice-v24{background:#d3431d;color:#fff;border-bottom:5px solid #f7b779}
 .campaign-notice-v24>.wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:25px}
 .campaign-notice-copy-v24{min-width:0}
