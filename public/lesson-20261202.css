@@ -40,3 +40,8 @@
 .lesson-credentials article p{font-size:15px;line-height:1.8;margin:0}
 .lesson-experience-note{font-size:14px;line-height:1.9;margin-top:28px;color:#775b4b}
 @media(max-width:800px){.lesson-experience-grid{grid-template-columns:1fr;gap:26px}.lesson-experience figure{max-width:520px;margin-inline:auto}.lesson-credentials{padding:24px}.lesson-credentials h4{font-size:17px}}
+
+/* トップは学びの雰囲気を伝えるイラストに。実写は下の紹介で掲載。 */
+.lesson-hero-illustration{position:absolute;inset:15px 0 100px;margin:0;display:flex;align-items:center}
+.lesson-hero-illustration img{width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:26px}
+@media(max-width:700px){.lesson-hero .lesson-scene{height:370px}.lesson-hero-illustration{inset:0 0 90px}.lesson-hero .lesson-scene>.scene-talk{bottom:0;left:0}}
