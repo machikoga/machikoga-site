@@ -45,3 +45,16 @@
 .lesson-hero-illustration{position:absolute;inset:15px 0 100px;margin:0;display:flex;align-items:center}
 .lesson-hero-illustration img{width:100%;height:auto;max-height:100%;object-fit:contain;border-radius:26px}
 @media(max-width:700px){.lesson-hero .lesson-scene{height:370px}.lesson-hero-illustration{inset:0 0 90px}.lesson-hero .lesson-scene>.scene-talk{bottom:0;left:0}}
+
+.lesson-hero .lesson-scene>.scene-talk{width:auto;left:24px;bottom:12px}
+.lesson-hero .lesson-scene>.scene-talk>p{font-size:15px;padding:12px 20px}
+
+.lesson-hero-illustration{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.lesson-hero-illustration img{min-height:0;flex:1;max-height:calc(100% - 76px)}
+.lesson-future-caption{font-size:24px;font-weight:900;line-height:1.5;letter-spacing:.02em;color:#b64023;text-align:center;order:2}
+.lesson-future-caption br{display:none}
+@media(max-width:700px){.lesson-future-caption{font-size:19px}.lesson-future-caption br{display:block}.lesson-hero-illustration{gap:10px}}
+
+.lesson-future-promise{font-size:20px;font-weight:700;line-height:1.8;margin:22px 0 16px}
+.lesson-hero-illustration img{flex:initial;max-height:100%;border-radius:26px}
+@media(max-width:700px){.lesson-future-promise{font-size:17px}.lesson-hero h1{font-size:clamp(25px,7vw,38px)}}
