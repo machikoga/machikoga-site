@@ -1,0 +1,14 @@
+
+.mkbox{font:normal 15px/1.7 system-ui,sans-serif;color:#173e34;background:#faf7ed;padding:18px max(5%,(100% - 1080px)/2);text-align:left;scroll-margin-top:110px}
+.mkbox *{box-sizing:border-box}
+.mkbox .mkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,224px),1fr));gap:9px}
+.mkbox details{margin:0;background:white;border:1px solid #d8dfd8;border-radius:12px;align-self:start;scroll-margin-top:112px}
+.mkbox summary{display:list-item;cursor:pointer;padding:12px;font-size:15px;line-height:1.5;font-weight:bold;color:#194f40}
+.mkbox details[open]{border-color:#257356;box-shadow:0 3px 12px #213d3212}
+.mkbox .mkbody{padding:0 14px 14px;font-size:14px}
+.mkbox a{display:block;padding:9px 0;color:#19513f;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.mkbox a.mkgo{background:#235841;color:white;padding:12px;border-radius:9px;text-align:center;text-decoration:none;margin:10px 0}
+.mkbox small{display:block;line-height:1.65;font-size:13px;margin-top:9px}
+.mkbox .mkfoot{display:flex;flex-wrap:wrap;gap:0 20px;align-items:center;font-size:14px}
+.mkbox .mkhead{font-weight:800;font-size:17px;margin-bottom:10px}
+@media(max-width:600px){.mkbox .mktop{grid-template-columns:1fr 1fr}.mkbox .mktop summary{font-size:14px;padding:10px}}
