@@ -12,3 +12,4 @@
 .mkbox .mkfoot{display:flex;flex-wrap:wrap;gap:0 20px;align-items:center;font-size:14px}
 .mkbox .mkhead{font-weight:800;font-size:17px;margin-bottom:10px}
 @media(max-width:600px){.mkbox .mktop{grid-template-columns:1fr 1fr}.mkbox .mktop summary{font-size:14px;padding:10px}}
+.mkbox a.mkline{border:1px solid #167047;color:#12613f;border-radius:9px;text-align:center;margin-top:12px;padding:10px 4px;text-decoration:none}

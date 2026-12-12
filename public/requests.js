@@ -3,10 +3,15 @@
 const box=document.querySelector('.mkbox');
 if(!box)return;
 const incoming=new URLSearchParams(location.search).get('src');
-const src=['qr','line','instagram','referral','lp','home','price'].includes(incoming)?incoming:'web';
+const src=['qr','line','instagram','referral','lp','home','price','story','card','event','flyer'].includes(incoming)?incoming:'web';
 box.querySelectorAll('a[data-mk]').forEach(a=>{
  const u=new URL(a.href);
  u.searchParams.set('src',src==='web'?box.dataset.origin:src);
+ a.href=u.href;
+});
+document.querySelectorAll('a[data-consult]').forEach(a=>{
+ const u=new URL(a.href);
+ if(src!=='web')u.searchParams.set('src',src);
  a.href=u.href;
 });
 function focusProduct(){
