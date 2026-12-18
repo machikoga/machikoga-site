@@ -17,10 +17,16 @@ document.querySelectorAll('a[data-consult]').forEach(a=>{
 function focusProduct(){
  const el=document.getElementById(location.hash.slice(1));
  if(el&&box.contains(el)&&el.tagName==='DETAILS'){
+ el.closest('.mkcategory').open=true;
  el.open=true;
  requestAnimationFrame(()=>el.scrollIntoView({block:'start'}));
  }
 }
+box.querySelectorAll('.mkcategory>summary').forEach(summary=>{
+ summary.addEventListener('click',()=>requestAnimationFrame(()=>{
+  if(summary.parentElement.open)summary.parentElement.scrollIntoView({block:'nearest'});
+ }));
+});
 focusProduct();window.addEventListener('hashchange',focusProduct);
 box.querySelectorAll('.mkgo').forEach(a=>{
  const code='MK-'+Array.from(crypto.getRandomValues(new Uint8Array(5)),v=>v.toString(16).padStart(2,'0')).join('').toUpperCase();
