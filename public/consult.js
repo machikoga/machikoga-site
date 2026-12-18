@@ -4,12 +4,32 @@ const sources={instagram:'Instagram',story:'ストーリーズ',line:'公式LINE
 const src=Object.prototype.hasOwnProperty.call(sources,q.get('src'))?q.get('src'):'web';
 const paths=["banner", "navimachi", "lesson", "banner", "banner", "navimachi", "navimachi", "navimachi", "pricing", "instagram", "support", "support", "support", "support", "lesson", "support"];
 const item=id('item'),opt=id('opt');
-if(paths.some((_,i)=>String(i)===q.get('item')))item.value=q.get('item');
+const goals=id('goals'),choices=Array.from(goals.querySelectorAll('input'));
+const groups=Array.from(item.querySelectorAll('optgroup'));
+const initial=q.get('item');
+const group=groups.find(g=>Array.from(g.children).some(o=>o.value===initial));
+let category=group?.label||choices[0].value;
+function choose(label,selected=''){
+ category=label;
+ const current=groups.find(g=>g.label===category);
+ item.replaceChildren(new Option('サービスは相談して決める',''));
+ if(current)item.append(...Array.from(current.children,o=>o.cloneNode(true)));
+ item.value=selected;
+ id('service').hidden=!current;
+ opt.checked=false;
+}
+goals.hidden=false;
+for(const radio of choices){
+ radio.checked=radio.value===category;
+ radio.onchange=()=>{if(radio.checked){choose(radio.value);update()}};
+}
+choose(category,group?initial:'');
 function update(){
  const n=item.value;
  const target=n===''?'index.html?src='+src+'#requests':paths[n]+'.html?src='+src+'#mk'+n;
  id('apply').href=target;
- const topic=n===''?'未定':item.selectedOptions[0].textContent;
+ opt.parentElement.hidden=n==='';
+ const topic=n!==''?item.selectedOptions[0].textContent:category===choices[0].value?'相談しながら決めたいです':category+'について相談したいです';
  const via={banner:'広告',pricing:'料金',support:'制作',instagram:'Instagram支援',lesson:'講習',navimachi:'ナビまち'};
  const from=Object.prototype.hasOwnProperty.call(via,q.get('via'))?'・'+via[q.get('via')]:'';
  const msgs={
