@@ -1,0 +1,67 @@
+/* 小金井の店舗紹介・SNS支援 */
+#main{--lf-red:#c43817;--lf-ink:#382c24;--lf-cream:#fbf6e6}
+.lf-menu{background:var(--lf-cream);color:var(--lf-ink)}
+.lf-menu>summary{cursor:pointer;text-align:center;padding:11px 12px;font-size:15px;font-weight:800;line-height:1.5;color:#99351d}
+.lf-menu .mkhead{display:none}
+.lf-menu .mkbox{background:var(--lf-cream);color:var(--lf-ink)}
+.lf-menu .mkbox :is(.mkstart,.mkgo){background:#b9361b;color:white}
+.lf-menu .mkbox :is(summary,.mkline,.mkfoot a,small){color:var(--lf-ink)}
+.lf-menu .mkbox :is(details,.mkline){border-color:#e3ceb3}
+#main .v-hero:has(.lf-hero){padding-block:clamp(28px,4vw,55px)!important;min-height:0!important}
+#main .v-hero-grid:has(.lf-hero){min-height:0!important}
+#main .lf-hero{display:block!important;color:var(--lf-ink);min-width:0}
+#main .lf-hero .lf-kicker{font-size:clamp(14px,1.5vw,19px);font-weight:800;line-height:1.5;margin:0 0 14px;color:#a2391c}
+#main .lf-hero h1{font-size:clamp(32px,4.4vw,58px)!important;font-weight:900;line-height:1.36!important;margin:0!important;letter-spacing:-.045em!important;color:var(--lf-ink)}
+#main .lf-hero h1 :is(span,em){font:inherit!important;letter-spacing:inherit!important;white-space:nowrap}
+#main .lf-hero h1 em{color:var(--lf-red)!important}
+#main .lf-hero h1 .copy-line{display:block}
+#main .lf-hero .lf-lead{font-size:clamp(16px,1.45vw,20px)!important;margin:16px 0 22px;line-height:1.72;font-weight:700}
+#main .lf-reach{display:flex;align-items:center;justify-content:space-between;padding:16px 0;border-block:1px solid #d6b88c;max-width:520px;line-height:1.4}
+#main .lf-reach>div{display:grid;gap:5px;font-size:clamp(12px,1.15vw,15px);font-weight:700}
+#main .lf-reach a{color:var(--lf-ink);text-underline-offset:4px}
+#main .lf-reach>div:first-child small{font-size:12px;color:#73594a}
+#main .lf-reach strong{font:900 clamp(31px,3.1vw,45px)/1.06 system-ui,sans-serif;letter-spacing:-.04em;color:var(--lf-red)}
+#main .lf-reach strong small{font-size:.48em;margin-left:2px}
+#main .lf-hero .v-actions{display:flex!important;flex-flow:row wrap;margin-top:20px!important;gap:12px;align-items:center;justify-content:flex-start}
+#main .lf-hero .v-actions>a{display:inline-flex!important;min-height:44px;align-items:center;justify-content:center;flex:none;max-width:100%;width:auto!important;margin:0!important;font-weight:800;font-size:15px;line-height:1.4}
+#main .lf-hero .v-actions>a:first-child{background:var(--lf-red);border:0;color:#fff;padding:13px 22px;border-radius:26px}
+#main .lf-hero .v-actions>a:not(:first-child){padding:8px 0;color:#a43919;background:none;border:none;box-shadow:none}
+#local-fans{background:var(--lf-cream);padding:32px 0}
+.lf-inner{width:min(92%,1150px);margin:auto}
+.lf-three,.lf-plan-pair{display:grid;grid-template-columns:1fr 1fr 1.07fr;gap:14px}
+.lf-item{background:#fff;border-radius:18px;padding:24px 16px;display:flex;align-items:center;gap:14px;color:var(--lf-ink)}
+.lf-item svg{flex:0 0 auto;width:clamp(44px,4.7vw,60px);height:auto;color:var(--lf-red)}
+.lf-item h3{font-size:clamp(16px,1.45vw,20px);line-height:1.5;letter-spacing:0;margin:0;color:inherit}
+.lf-item h3 strong{display:block;color:var(--lf-red);font-weight:900;font-size:clamp(19px,1.85vw,26px);letter-spacing:-.04em}
+.lf-item p{font-size:14px;line-height:1.55;margin:9px 0 0;color:inherit}
+.lf-item:last-child{background:var(--lf-red);color:white}
+.lf-item:last-child :is(strong,svg){color:inherit}
+.lf-item:last-child strong{font-size:clamp(21px,2vw,29px)}
+.lf-plan-pair{margin:18px 0;grid-template-columns:1fr 1fr;gap:24px}
+.lf-plan-pair h4{margin:0 0 10px;font-size:20px;color:#ae371f}
+.lf-plan-pair>div{border-top:2px solid #ecd3b4;padding:16px 0 0;scroll-margin-top:160px}
+#main .lf-plan-pair p{font-size:16px;margin:6px 0}
+@media(max-width:1000px){
+ .lf-item{flex-flow:column;text-align:center}
+ #main .lf-reach{display:grid;grid-template-columns:1.1fr 1fr;gap:11px}
+ #main .lf-reach>div:first-child{display:flex;align-items:center;grid-column:1/-1;gap:10px}
+ #main .lf-reach>div{font-size:14px}
+ #main .lf-hero h1{font-size:min(4.12vw,40px)!important}
+}
+@media(max-width:800px){
+ #main .v-hero-grid:has(.lf-hero){display:grid;grid-template-columns:1fr!important;gap:24px}
+ #main .lf-hero{grid-row:1;text-align:left}
+ #main .lf-hero h1{font-size:clamp(28px,9.3vw,46px)!important}
+ #main .lf-hero .lf-lead{font-size:clamp(14px,4.05vw,17px)!important;margin:12px 0}
+ #main .lf-hero .v-actions{margin-top:14px!important;gap:10px}
+ #main .lf-hero .v-actions>a{font-size:clamp(13px,3.65vw,15px);min-height:42px}
+ #main .lf-hero .v-actions>a:first-child{padding:11px 15px}
+ #main .lf-reach{padding:12px 0}
+ #main .lf-reach>div{font-size:13px;gap:3px}
+ #main .lf-reach strong{font-size:36px}
+ .lf-item{flex-flow:row;text-align:left;padding:20px;gap:20px}
+ .lf-item h3 strong,.lf-item:last-child strong{font-size:22px}
+ .lf-item p{margin-top:5px}
+ .lf-three,.lf-plan-pair{grid-template-columns:1fr}
+ .lf-item svg{width:48px}
+}
